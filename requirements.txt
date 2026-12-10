@@ -1,0 +1,6 @@
+streamlit
+pandas
+python-pptx
+pypdf
+phidata
+groq
